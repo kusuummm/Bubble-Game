@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(135, 170, 135);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#panel{
+    width: 90%;
+    height: 90%;
+    background-color: white;
+    border-radius: 10px;
+}
+
+#ptop{
+    padding: 0px 30%;
+    height: 100px;
+    width: 100%;
+    background-color: rgb(72, 104, 72);
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.elem{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.elem h2{
+    font-family: 500;
+    font-size: 22px;
+}
+
+.box{
+    padding: 10px 20px;
+    background-color: white;
+    border-radius: 5px;
+    color: rgb(18, 119, 57);
+    font-size: 22px;
+    font-weight: 600;
+}
+
+#pbtm{
+    width: 100%;
+    height: calc(100% - 100px);
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 8px;
+}
+
+.bubble{
+    width: 60px;
+    height: 60px;
+    background-color: rgb(72, 104, 72);
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+}
+
+.bubble:hover{
+    cursor: pointer;
+    background-color: rgb(20, 44, 29);
+    font-size: 25px;
+}
